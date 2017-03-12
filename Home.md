@@ -34,3 +34,10 @@ So that I can get free advertisements and recommendations.
 14) Free to download: As a user, I want this application to be free to download from the app store, so that it saves me money 
 
 15) Nutrition info: As a user, I want this application to give me nutrition information about the food items in the menu, so that I can make healthier choices
+
+Lessons learnt from Sprint 1:
+
+1) Start work early.
+2) Spend more time on testing.
+3) Find a different way of dividing work between team members than pair programming.
+4) Communicate better. 
