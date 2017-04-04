@@ -41,3 +41,10 @@ Lessons learnt from Sprint 1:
 2) Spend more time on testing.
 3) Find a different way of dividing work between team members than pair programming.
 4) Communicate better. 
+
+Areas Focusing on Sprint 2:
+
+Price Conversion: Andrew
+Info page: Fatima
+Dish Review: Abhiyudai and Ben
+Nutrition Info: Abhiyudai and Ben 
